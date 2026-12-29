@@ -1,0 +1,3970 @@
+{
+  "categories": [
+    [
+      "Что за штука?",
+      "🔎",
+      "Объясните значение необычного названия.",
+      "Слова и их значения"
+    ],
+    [
+      "Мультфильмы",
+      "📺",
+      "Назовите отечественный мультфильм по изображению.",
+      "Кадры и персонажи"
+    ],
+    [
+      "Тайный склад ТИАН",
+      "🧪",
+      "Угадайте назначение настоящего товара ТИАН-Трейд по фотографии.",
+      "Товары компании"
+    ],
+    [
+      "Обувь",
+      "👟",
+      "Назовите бренд обуви.",
+      "Фотографии обуви"
+    ],
+    [
+      "Фильмы",
+      "🎬",
+      "Угадайте фильм по изображению. Название скрыто кадрированием.",
+      "Кадры и постеры"
+    ],
+    [
+      "Злодеи",
+      "🃏",
+      "Назовите злодея.",
+      "Персонажи"
+    ],
+    [
+      "Зумеры",
+      "💬",
+      "Назовите сленговое слово по определению.",
+      "Определения"
+    ],
+    [
+      "Новогодний переполох",
+      "🎄",
+      "Отвечайте на вопросы о праздниках, традициях и зимних вещах.",
+      "Новогодние загадки"
+    ],
+    [
+      "Что внутри?",
+      "🔬",
+      "Узнайте привычный предмет по увеличенному фрагменту или необычной детали.",
+      "Макрофрагменты"
+    ],
+    [
+      "Мебель",
+      "🛋️",
+      "Назовите предмет мебели.",
+      "Фотографии"
+    ],
+    [
+      "Одежда",
+      "🧥",
+      "Угадайте произведение по костюму персонажа.",
+      "Костюмы персонажей"
+    ],
+    [
+      "Молоко без мифов",
+      "🥛",
+      "Определите, правда это или ложь. Ведущий может прочитать пояснение.",
+      "Правда или ложь"
+    ],
+    [
+      "Приложения",
+      "📱",
+      "Назовите приложение по значку.",
+      "Логотипы"
+    ],
+    [
+      "Мультики",
+      "🐭",
+      "Назовите зарубежный мультфильм.",
+      "Кадры и постеры"
+    ],
+    [
+      "География ТИАН",
+      "🗺️",
+      "Угадайте город, где есть офис или представительство ТИАН-Трейд.",
+      "Города России"
+    ],
+    [
+      "Еда в разрезе",
+      "🥝",
+      "Угадайте еду по срезу.",
+      "Фотографии в разрезе"
+    ],
+    [
+      "Шоколадки",
+      "🍫",
+      "Назовите сладость по фрагменту упаковки.",
+      "Оригинальные упаковки"
+    ],
+    [
+      "Профессии",
+      "🧰",
+      "Назовите профессию по инструменту.",
+      "Фотографии инструментов"
+    ],
+    [
+      "Дорожные знаки",
+      "🚸",
+      "Назовите дорожный знак.",
+      "Дорожные знаки"
+    ],
+    [
+      "Автомобили",
+      "🚘",
+      "Назовите марку автомобиля.",
+      "Фотографии автомобилей"
+    ]
+  ],
+  "cards": [
+    [
+      {
+        "id": "0-0",
+        "category": 0,
+        "prompt": "Что такое: «Пипидастр»?",
+        "answer": "Метёлка для удаления пыли",
+        "image": "assets/c00-00.jpg",
+        "answerOnly": true,
+        "masks": [],
+        "width": 543,
+        "height": 540
+      },
+      {
+        "id": "0-1",
+        "category": 0,
+        "prompt": "Что такое: «Эглет»?",
+        "answer": "Наконечник шнурка",
+        "image": "assets/c00-01.jpg",
+        "answerOnly": true,
+        "masks": [],
+        "width": 766,
+        "height": 548
+      },
+      {
+        "id": "0-2",
+        "category": 0,
+        "prompt": "Что такое: «Кюлоты»?",
+        "answer": "Широкие укороченные брюки",
+        "image": "assets/c00-02.jpg",
+        "answerOnly": true,
+        "masks": [],
+        "width": 700,
+        "height": 926
+      },
+      {
+        "id": "0-3",
+        "category": 0,
+        "prompt": "Что такое: «Штрипка»?",
+        "answer": "Петля внизу брючины, проходящая под стопой",
+        "image": "assets/c00-03.jpg",
+        "answerOnly": true,
+        "masks": [],
+        "width": 960,
+        "height": 600
+      },
+      {
+        "id": "0-4",
+        "category": 0,
+        "prompt": "Что такое: «Френч-пресс»?",
+        "answer": "Сосуд с поршнем для заваривания кофе или чая",
+        "image": "assets/c00-04.jpg",
+        "answerOnly": true,
+        "masks": [],
+        "width": 1200,
+        "height": 1200
+      },
+      {
+        "id": "0-5",
+        "category": 0,
+        "prompt": "Что такое: «Джезва»?",
+        "answer": "Турка для приготовления кофе",
+        "image": "assets/c00-05.webp",
+        "answerOnly": true,
+        "masks": [],
+        "width": 1620,
+        "height": 1620
+      },
+      {
+        "id": "0-6",
+        "category": 0,
+        "prompt": "Что такое: «Каподастр»?",
+        "answer": "Зажим на грифе гитары для изменения высоты звучания",
+        "image": "assets/c00-06.jpg",
+        "answerOnly": true,
+        "masks": [],
+        "width": 970,
+        "height": 728
+      },
+      {
+        "id": "0-7",
+        "category": 0,
+        "prompt": "Что такое: «Рамекин»?",
+        "answer": "Небольшая порционная форма для запекания",
+        "image": "assets/c00-07.jpg",
+        "answerOnly": true,
+        "masks": [],
+        "width": 1200,
+        "height": 912
+      },
+      {
+        "id": "0-8",
+        "category": 0,
+        "prompt": "Что такое: «Кокотница»?",
+        "answer": "Маленькая посуда с ручкой для порционных горячих блюд",
+        "image": "assets/c00-08.jpg",
+        "answerOnly": true,
+        "masks": [],
+        "width": 1067,
+        "height": 719
+      },
+      {
+        "id": "0-9",
+        "category": 0,
+        "prompt": "Что такое: «Мензурка»?",
+        "answer": "Мерный сосуд для жидкости",
+        "image": "assets/c00-09.jpg",
+        "answerOnly": true,
+        "masks": [],
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": "0-10",
+        "category": 0,
+        "prompt": "Что такое: «Фермуар»?",
+        "answer": "Застёжка на сумочке или украшении",
+        "image": "assets/c00-10.jpg",
+        "answerOnly": true,
+        "masks": [],
+        "width": 1340,
+        "height": 1109
+      },
+      {
+        "id": "0-11",
+        "category": 0,
+        "prompt": "Что такое: «Гамаши»?",
+        "answer": "Накладки, защищающие нижнюю часть ноги и обувь",
+        "image": "assets/c00-11.jpg",
+        "answerOnly": true,
+        "masks": [],
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": "0-12",
+        "category": 0,
+        "prompt": "Что такое: «Мольберт»?",
+        "answer": "Подставка для холста или доски художника",
+        "image": "assets/c00-12.jpg",
+        "answerOnly": true,
+        "masks": [],
+        "width": 3072,
+        "height": 4096
+      },
+      {
+        "id": "0-13",
+        "category": 0,
+        "prompt": "Что такое: «Пюпитр»?",
+        "answer": "Подставка для нот",
+        "image": "assets/c00-13.jpg",
+        "answerOnly": true,
+        "masks": [],
+        "width": 320,
+        "height": 320
+      },
+      {
+        "id": "0-14",
+        "category": 0,
+        "prompt": "Что такое: «Кернер»?",
+        "answer": "Инструмент для нанесения углубления перед сверлением",
+        "image": "assets/c00-14.jpg",
+        "answerOnly": true,
+        "masks": [],
+        "width": 2400,
+        "height": 1600
+      },
+      {
+        "id": "0-15",
+        "category": 0,
+        "prompt": "Что такое: «Люверс»?",
+        "answer": "Кольцо, укрепляющее отверстие в ткани или другом материале",
+        "image": "assets/c00-15.jpg",
+        "answerOnly": true,
+        "masks": [],
+        "width": 972,
+        "height": 800
+      }
+    ],
+    [
+      {
+        "id": "1-0",
+        "category": 1,
+        "prompt": "Назовите отечественный мультфильм.",
+        "answer": "Каникулы в Простоквашино",
+        "image": "assets/c01-00.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 793,
+        "height": 600
+      },
+      {
+        "id": "1-1",
+        "category": 1,
+        "prompt": "Назовите отечественный мультфильм.",
+        "answer": "Летучий корабль",
+        "image": "assets/c01-01.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 720,
+        "height": 544
+      },
+      {
+        "id": "1-2",
+        "category": 1,
+        "prompt": "Назовите отечественный мультфильм.",
+        "answer": "Крошка Енот",
+        "image": "assets/c01-02.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 800,
+        "height": 600
+      },
+      {
+        "id": "1-3",
+        "category": 1,
+        "prompt": "Назовите отечественный мультфильм.",
+        "answer": "38 попугаев",
+        "image": "assets/c01-03.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 810,
+        "height": 498
+      },
+      {
+        "id": "1-4",
+        "category": 1,
+        "prompt": "Как называется мультфильм о маленьком домовёнке, который поселился у девочки Наташи?",
+        "answer": "Приключения домовёнка Кузи",
+        "image": "",
+        "answerOnly": false,
+        "masks": []
+      },
+      {
+        "id": "1-5",
+        "category": 1,
+        "prompt": "Назовите отечественный мультфильм.",
+        "answer": "Падал прошлогодний снег",
+        "image": "assets/c01-05.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1200,
+        "height": 643
+      },
+      {
+        "id": "1-6",
+        "category": 1,
+        "prompt": "Назовите отечественный мультфильм.",
+        "answer": "Жил-был пёс",
+        "image": "assets/c01-06.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1020,
+        "height": 680
+      },
+      {
+        "id": "1-7",
+        "category": 1,
+        "prompt": "Назовите отечественный мультфильм.",
+        "answer": "Пластилиновая ворона",
+        "image": "assets/c01-07.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "id": "1-8",
+        "category": 1,
+        "prompt": "Назовите отечественный мультфильм.",
+        "answer": "Мешок яблок",
+        "image": "assets/c01-08.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "id": "1-9",
+        "category": 1,
+        "prompt": "Назовите отечественный мультфильм.",
+        "answer": "Паровозик из Ромашково",
+        "image": "assets/c01-09.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 944,
+        "height": 528
+      },
+      {
+        "id": "1-10",
+        "category": 1,
+        "prompt": "Назовите отечественный мультфильм.",
+        "answer": "Тайна третьей планеты",
+        "image": "assets/c01-10.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1418,
+        "height": 1013
+      },
+      {
+        "id": "1-11",
+        "category": 1,
+        "prompt": "В каком советском мультфильме крошечная героиня появляется из цветка, путешествует с ласточкой и встречает эльфов?",
+        "answer": "Дюймовочка (1964)",
+        "image": "",
+        "answerOnly": false,
+        "masks": []
+      },
+      {
+        "id": "1-12",
+        "category": 1,
+        "prompt": "Назовите отечественный мультфильм.",
+        "answer": "Вовка в Тридевятом царстве",
+        "image": "assets/c01-12.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 783,
+        "height": 592
+      },
+      {
+        "id": "1-13",
+        "category": 1,
+        "prompt": "Назовите отечественный мультфильм.",
+        "answer": "Каникулы Бонифация",
+        "image": "assets/c01-13.png",
+        "answerOnly": false,
+        "masks": [],
+        "width": 956,
+        "height": 720
+      },
+      {
+        "id": "1-14",
+        "category": 1,
+        "prompt": "Назовите отечественный мультфильм.",
+        "answer": "Чебурашка (1971)",
+        "image": "assets/c01-14.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 480,
+        "height": 270
+      },
+      {
+        "id": "1-15",
+        "category": 1,
+        "prompt": "Назовите отечественный мультфильм.",
+        "answer": "Маша и Медведь",
+        "image": "assets/c01-15.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1200,
+        "height": 630
+      }
+    ],
+    [
+      {
+        "id": "2-0",
+        "category": 2,
+        "prompt": "Для чего используется этот товар?",
+        "answer": "Для определения остатков антибиотиков в молоке (экспресс-тест 4Sensor)",
+        "image": "assets/c02-00.png",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1024,
+        "height": 597
+      },
+      {
+        "id": "2-1",
+        "category": 2,
+        "prompt": "Для чего используется этот товар?",
+        "answer": "Для маркировки и идентификации крупного рогатого скота (ушная бирка)",
+        "image": "assets/c02-01.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "id": "2-2",
+        "category": 2,
+        "prompt": "Для чего используется этот товар?",
+        "answer": "Для временной цветной маркировки животных (карандаш TIAN)",
+        "image": "assets/c02-02.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "id": "2-3",
+        "category": 2,
+        "prompt": "Для чего используется этот товар?",
+        "answer": "Для ловли летающих насекомых (липкая лента TIAN)",
+        "image": "assets/c02-03.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1122,
+        "height": 1402
+      },
+      {
+        "id": "2-4",
+        "category": 2,
+        "prompt": "Для чего используется этот товар?",
+        "answer": "Для одноразовой обработки и осушения вымени (бумага ANKAR)",
+        "image": "assets/c02-04.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "id": "2-5",
+        "category": 2,
+        "prompt": "Для чего используется этот товар?",
+        "answer": "Для очистки вымени перед доением (ANKAR BEFORE)",
+        "image": "assets/c02-05.png",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "id": "2-6",
+        "category": 2,
+        "prompt": "Для чего используется этот товар?",
+        "answer": "Для нанесения дезинфицирующего средства на соски вымени (стаканчик NON-RETURN)",
+        "image": "assets/c02-06.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1536,
+        "height": 1024
+      },
+      {
+        "id": "2-7",
+        "category": 2,
+        "prompt": "Для чего используется этот товар?",
+        "answer": "Для выпойки телят (ведро ANKAR)",
+        "image": "assets/c02-07.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1448,
+        "height": 1086
+      },
+      {
+        "id": "2-8",
+        "category": 2,
+        "prompt": "Для чего используется этот товар?",
+        "answer": "Для установки фильтрующего элемента в молочную линию (корпус фильтра TIAN)",
+        "image": "assets/c02-08.png",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1374,
+        "height": 1145
+      },
+      {
+        "id": "2-9",
+        "category": 2,
+        "prompt": "Для чего используется этот товар?",
+        "answer": "Для питания электрической изгороди (электропастух OLLI)",
+        "image": "assets/c02-09.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "id": "2-10",
+        "category": 2,
+        "prompt": "Для чего используется этот товар?",
+        "answer": "Для поения коров и телят (поилка)",
+        "image": "assets/c02-10.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "id": "2-11",
+        "category": 2,
+        "prompt": "Для чего используется этот товар?",
+        "answer": "Для оценки качества молозива по показателю Brix (рефрактометр)",
+        "image": "assets/c02-11.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "id": "2-12",
+        "category": 2,
+        "prompt": "Для чего используется этот товар?",
+        "answer": "Для санитарной обработки подошв обуви (дезковрик)",
+        "image": "assets/c02-12.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "id": "2-13",
+        "category": 2,
+        "prompt": "Для чего используется этот товар?",
+        "answer": "Для измерения влажности зерна (WILE 55)",
+        "image": "assets/c02-13.webp",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "id": "2-14",
+        "category": 2,
+        "prompt": "Для чего используется этот товар?",
+        "answer": "Для защиты рук при работе (нитриловые перчатки TIAN)",
+        "image": "assets/c02-14.png",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1402,
+        "height": 1122
+      },
+      {
+        "id": "2-15",
+        "category": 2,
+        "prompt": "Для чего используется этот товар?",
+        "answer": "Для обработки сосков после доения (стаканчик KERBL)",
+        "image": "assets/c02-15.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1254,
+        "height": 1254
+      }
+    ],
+    [
+      {
+        "id": "3-0",
+        "category": 3,
+        "prompt": "Назовите бренд обуви.",
+        "answer": "Skechers",
+        "image": "assets/c03-00.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1844,
+        "height": 1033
+      },
+      {
+        "id": "3-1",
+        "category": 3,
+        "prompt": "Назовите бренд обуви.",
+        "answer": "Fila",
+        "image": "assets/c03-01.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1500,
+        "height": 1125
+      },
+      {
+        "id": "3-2",
+        "category": 3,
+        "prompt": "Назовите бренд обуви.",
+        "answer": "ECCO",
+        "image": "assets/c03-02.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 750,
+        "height": 750
+      },
+      {
+        "id": "3-3",
+        "category": 3,
+        "prompt": "Назовите бренд обуви.",
+        "answer": "Nike",
+        "image": "assets/c03-03.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1750,
+        "height": 1120
+      },
+      {
+        "id": "3-4",
+        "category": 3,
+        "prompt": "Назовите бренд обуви.",
+        "answer": "Adidas",
+        "image": "assets/c03-04.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1279,
+        "height": 1280
+      },
+      {
+        "id": "3-5",
+        "category": 3,
+        "prompt": "Назовите бренд обуви.",
+        "answer": "Puma",
+        "image": "assets/c03-05.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 2000,
+        "height": 2000
+      },
+      {
+        "id": "3-6",
+        "category": 3,
+        "prompt": "Назовите бренд обуви.",
+        "answer": "Reebok",
+        "image": "assets/c03-06.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1714,
+        "height": 1200
+      },
+      {
+        "id": "3-7",
+        "category": 3,
+        "prompt": "Назовите бренд обуви.",
+        "answer": "New Balance",
+        "image": "assets/c03-07.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1000,
+        "height": 750
+      },
+      {
+        "id": "3-8",
+        "category": 3,
+        "prompt": "Назовите бренд обуви.",
+        "answer": "Converse",
+        "image": "assets/c03-08.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1280,
+        "height": 1280
+      },
+      {
+        "id": "3-9",
+        "category": 3,
+        "prompt": "Назовите бренд обуви.",
+        "answer": "Vans",
+        "image": "assets/c03-09.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": "3-10",
+        "category": 3,
+        "prompt": "Назовите бренд обуви.",
+        "answer": "Crocs",
+        "image": "assets/c03-10.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1024,
+        "height": 801
+      },
+      {
+        "id": "3-11",
+        "category": 3,
+        "prompt": "Назовите бренд обуви.",
+        "answer": "Timberland",
+        "image": "assets/c03-11.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1300,
+        "height": 1300
+      },
+      {
+        "id": "3-12",
+        "category": 3,
+        "prompt": "Назовите бренд обуви.",
+        "answer": "UGG",
+        "image": "assets/c03-12.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1080,
+        "height": 1440
+      },
+      {
+        "id": "3-13",
+        "category": 3,
+        "prompt": "Назовите бренд обуви.",
+        "answer": "Dr. Martens",
+        "image": "assets/c03-13.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 871,
+        "height": 424
+      },
+      {
+        "id": "3-14",
+        "category": 3,
+        "prompt": "Назовите бренд обуви.",
+        "answer": "Jordan",
+        "image": "assets/c03-14.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 320,
+        "height": 320
+      },
+      {
+        "id": "3-15",
+        "category": 3,
+        "prompt": "Назовите бренд обуви.",
+        "answer": "Lacoste",
+        "image": "assets/c03-15.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1000,
+        "height": 1000
+      }
+    ],
+    [
+      {
+        "id": "4-0",
+        "category": 4,
+        "prompt": "Угадайте фильм.",
+        "answer": "Иван Васильевич меняет профессию",
+        "image": "assets/c04-00.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1478,
+        "height": 1086
+      },
+      {
+        "id": "4-1",
+        "category": 4,
+        "prompt": "Угадайте фильм.",
+        "answer": "Бриллиантовая рука",
+        "image": "assets/c04-01.webp",
+        "answerOnly": false,
+        "masks": [],
+        "width": 480,
+        "height": 270
+      },
+      {
+        "id": "4-2",
+        "category": 4,
+        "prompt": "Угадайте фильм.",
+        "answer": "Джентльмены удачи",
+        "image": "assets/c04-02.jpeg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1000,
+        "height": 758
+      },
+      {
+        "id": "4-3",
+        "category": 4,
+        "prompt": "Угадайте фильм.",
+        "answer": "Любовь и голуби",
+        "image": "assets/c04-03.webp",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "id": "4-4",
+        "category": 4,
+        "prompt": "Угадайте фильм.",
+        "answer": "Служебный роман",
+        "image": "assets/c04-04.jpeg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1600,
+        "height": 1067
+      },
+      {
+        "id": "4-5",
+        "category": 4,
+        "prompt": "Угадайте фильм.",
+        "answer": "Операция Ы и другие приключения Шурика",
+        "image": "assets/c04-05.webp",
+        "answerOnly": false,
+        "masks": [],
+        "width": 480,
+        "height": 270
+      },
+      {
+        "id": "4-6",
+        "category": 4,
+        "prompt": "Угадайте фильм.",
+        "answer": "Маска",
+        "image": "assets/c04-06.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1600,
+        "height": 883
+      },
+      {
+        "id": "4-7",
+        "category": 4,
+        "prompt": "Угадайте фильм.",
+        "answer": "День сурка",
+        "image": "assets/c04-07.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1100,
+        "height": 800
+      },
+      {
+        "id": "4-8",
+        "category": 4,
+        "prompt": "Угадайте фильм.",
+        "answer": "Шоу Трумана",
+        "image": "assets/c04-08.jpeg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1600,
+        "height": 900
+      },
+      {
+        "id": "4-9",
+        "category": 4,
+        "prompt": "Угадайте фильм.",
+        "answer": "1+1",
+        "image": "assets/c04-09.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1200,
+        "height": 794
+      },
+      {
+        "id": "4-10",
+        "category": 4,
+        "prompt": "Угадайте фильм.",
+        "answer": "Дьявол носит Prada",
+        "image": "assets/c04-10.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1500,
+        "height": 992
+      },
+      {
+        "id": "4-11",
+        "category": 4,
+        "prompt": "Угадайте фильм.",
+        "answer": "Ночь в музее",
+        "image": "assets/c04-11.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1500,
+        "height": 600
+      },
+      {
+        "id": "4-12",
+        "category": 4,
+        "prompt": "Угадайте фильм.",
+        "answer": "Мумия (1999)",
+        "image": "assets/c04-12.webp",
+        "answerOnly": false,
+        "masks": [],
+        "width": 2000,
+        "height": 1346
+      },
+      {
+        "id": "4-13",
+        "category": 4,
+        "prompt": "Угадайте фильм.",
+        "answer": "Крепкий орешек",
+        "image": "assets/c04-13.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "id": "4-14",
+        "category": 4,
+        "prompt": "Угадайте фильм.",
+        "answer": "Гладиатор (2000)",
+        "image": "assets/c04-14.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1000,
+        "height": 710
+      },
+      {
+        "id": "4-15",
+        "category": 4,
+        "prompt": "Угадайте фильм.",
+        "answer": "Одиннадцать друзей Оушена",
+        "image": "assets/c04-15.webp",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1920,
+        "height": 1080
+      }
+    ],
+    [
+      {
+        "id": "5-0",
+        "category": 5,
+        "prompt": "Назовите персонажа.",
+        "answer": "Гринч",
+        "image": "assets/c05-00.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 900,
+        "height": 600
+      },
+      {
+        "id": "5-1",
+        "category": 5,
+        "prompt": "Назовите персонажа.",
+        "answer": "Лорд Фаркуад",
+        "image": "assets/c05-01.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1477,
+        "height": 1404
+      },
+      {
+        "id": "5-2",
+        "category": 5,
+        "prompt": "Назовите персонажа.",
+        "answer": "Гастон (Красавица и Чудовище)",
+        "image": "assets/c05-02.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1200,
+        "height": 1200
+      },
+      {
+        "id": "5-3",
+        "category": 5,
+        "prompt": "Назовите персонажа.",
+        "answer": "Джафар (Аладдин)",
+        "image": "assets/c05-03.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 900,
+        "height": 1200
+      },
+      {
+        "id": "5-4",
+        "category": 5,
+        "prompt": "Назовите персонажа.",
+        "answer": "Аид (Геркулес)",
+        "image": "assets/c05-04.webp",
+        "answerOnly": false,
+        "masks": [],
+        "width": 480,
+        "height": 206
+      },
+      {
+        "id": "5-5",
+        "category": 5,
+        "prompt": "Назовите персонажа.",
+        "answer": "Изма (Похождения императора)",
+        "image": "assets/c05-05.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 639,
+        "height": 707
+      },
+      {
+        "id": "5-6",
+        "category": 5,
+        "prompt": "Назовите персонажа.",
+        "answer": "Мама Готель",
+        "image": "assets/c05-06.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1094,
+        "height": 1080
+      },
+      {
+        "id": "5-7",
+        "category": 5,
+        "prompt": "Назовите персонажа.",
+        "answer": "Ронан Обвинитель",
+        "image": "assets/c05-07.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 735,
+        "height": 743
+      },
+      {
+        "id": "5-8",
+        "category": 5,
+        "prompt": "Назовите персонажа.",
+        "answer": "Ганс (Холодное сердце)",
+        "image": "assets/c05-08.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1200,
+        "height": 1200
+      },
+      {
+        "id": "5-9",
+        "category": 5,
+        "prompt": "Назовите персонажа.",
+        "answer": "Мориарти (Шерлок)",
+        "image": "assets/c05-09.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 795,
+        "height": 795
+      },
+      {
+        "id": "5-10",
+        "category": 5,
+        "prompt": "Назовите персонажа.",
+        "answer": "Саруман",
+        "image": "assets/c05-10.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1222,
+        "height": 1222
+      },
+      {
+        "id": "5-11",
+        "category": 5,
+        "prompt": "Назовите персонажа.",
+        "answer": "Беллатриса Лестрейндж",
+        "image": "assets/c05-11.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 600,
+        "height": 749
+      },
+      {
+        "id": "5-12",
+        "category": 5,
+        "prompt": "Назовите персонажа.",
+        "answer": "Долорес Амбридж",
+        "image": "assets/c05-12.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1122,
+        "height": 1122
+      },
+      {
+        "id": "5-13",
+        "category": 5,
+        "prompt": "Назовите персонажа.",
+        "answer": "Дейви Джонс",
+        "image": "assets/c05-13.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 998,
+        "height": 1400
+      },
+      {
+        "id": "5-14",
+        "category": 5,
+        "prompt": "Назовите персонажа.",
+        "answer": "Лорд Шэнь",
+        "image": "assets/c05-14.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1680,
+        "height": 1050
+      },
+      {
+        "id": "5-15",
+        "category": 5,
+        "prompt": "Назовите персонажа.",
+        "answer": "Мисс Транчбулл",
+        "image": "assets/c05-15.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 990,
+        "height": 963
+      }
+    ],
+    [
+      {
+        "id": "6-0",
+        "category": 6,
+        "prompt": "Что-то необычайно сильное или выгодное.",
+        "answer": "Имба",
+        "image": "",
+        "answerOnly": true,
+        "masks": []
+      },
+      {
+        "id": "6-1",
+        "category": 6,
+        "prompt": "Фраза-согласие, когда ситуация знакома по собственному опыту.",
+        "answer": "Жиза",
+        "image": "",
+        "answerOnly": true,
+        "masks": []
+      },
+      {
+        "id": "6-2",
+        "category": 6,
+        "prompt": "Интернет-образ независимого человека, который не стремится к чужому одобрению.",
+        "answer": "Сигма",
+        "image": "",
+        "answerOnly": true,
+        "masks": []
+      },
+      {
+        "id": "6-3",
+        "category": 6,
+        "prompt": "Шумная популярность и ажиотаж вокруг чего-либо.",
+        "answer": "Хайп",
+        "image": "",
+        "answerOnly": true,
+        "masks": []
+      },
+      {
+        "id": "6-4",
+        "category": 6,
+        "prompt": "Одобрение мнения, которое кажется правильным и очевидным.",
+        "answer": "База",
+        "image": "",
+        "answerOnly": true,
+        "masks": []
+      },
+      {
+        "id": "6-5",
+        "category": 6,
+        "prompt": "Ироничное обозначение неухоженного мужчины среднего возраста.",
+        "answer": "Скуф",
+        "image": "",
+        "answerOnly": true,
+        "masks": []
+      },
+      {
+        "id": "6-6",
+        "category": 6,
+        "prompt": "Доказательство сказанного, например скриншот.",
+        "answer": "Пруф",
+        "image": "",
+        "answerOnly": true,
+        "masks": []
+      },
+      {
+        "id": "6-7",
+        "category": 6,
+        "prompt": "Быстро проверить или посмотреть что-либо.",
+        "answer": "Чекнуть",
+        "image": "",
+        "answerOnly": true,
+        "masks": []
+      },
+      {
+        "id": "6-8",
+        "category": 6,
+        "prompt": "Представлять двоих людей или персонажей романтической парой.",
+        "answer": "Шипперить",
+        "image": "",
+        "answerOnly": true,
+        "masks": []
+      },
+      {
+        "id": "6-9",
+        "category": 6,
+        "prompt": "Возвращение после долгого отсутствия или неудачи.",
+        "answer": "Камбэк",
+        "image": "",
+        "answerOnly": true,
+        "masks": []
+      },
+      {
+        "id": "6-10",
+        "category": 6,
+        "prompt": "Случайный выбор, не зависящий от предпочтений.",
+        "answer": "Рандом",
+        "image": "",
+        "answerOnly": true,
+        "masks": []
+      },
+      {
+        "id": "6-11",
+        "category": 6,
+        "prompt": "Злиться и резко реагировать на происходящее.",
+        "answer": "Агриться",
+        "image": "",
+        "answerOnly": true,
+        "masks": []
+      },
+      {
+        "id": "6-12",
+        "category": 6,
+        "prompt": "Раскрытие важной детали сюжета заранее.",
+        "answer": "Спойлер",
+        "image": "",
+        "answerOnly": true,
+        "masks": []
+      },
+      {
+        "id": "6-13",
+        "category": 6,
+        "prompt": "Человек, чьё общение регулярно отравляет атмосферу.",
+        "answer": "Токсик",
+        "image": "",
+        "answerOnly": true,
+        "masks": []
+      },
+      {
+        "id": "6-14",
+        "category": 6,
+        "prompt": "Работать с задержками и зависаниями.",
+        "answer": "Лагать",
+        "image": "",
+        "answerOnly": true,
+        "masks": []
+      },
+      {
+        "id": "6-15",
+        "category": 6,
+        "prompt": "Страх пропустить что-то важное или интересное.",
+        "answer": "Фомо",
+        "image": "",
+        "answerOnly": true,
+        "masks": []
+      }
+    ],
+    [
+      {
+        "id": "7-0",
+        "category": 7,
+        "prompt": "Как называются часы на Спасской башне, по которым встречают Новый год?",
+        "answer": "Куранты",
+        "image": "",
+        "answerOnly": true,
+        "masks": []
+      },
+      {
+        "id": "7-1",
+        "category": 7,
+        "prompt": "Как называется украшение из блестящих узких полосок, похожее на дождь?",
+        "answer": "Дождик",
+        "image": "",
+        "answerOnly": true,
+        "masks": []
+      },
+      {
+        "id": "7-2",
+        "category": 7,
+        "prompt": "Какая зимняя фигурка обычно состоит из трёх снежных комов?",
+        "answer": "Снеговик",
+        "image": "",
+        "answerOnly": true,
+        "masks": []
+      },
+      {
+        "id": "7-3",
+        "category": 7,
+        "prompt": "Как называется внучка Деда Мороза?",
+        "answer": "Снегурочка",
+        "image": "",
+        "answerOnly": true,
+        "masks": []
+      },
+      {
+        "id": "7-4",
+        "category": 7,
+        "prompt": "Как называется тонкая палочка, которая осыпается искрами, когда её зажигают?",
+        "answer": "Бенгальский огонь",
+        "image": "",
+        "answerOnly": true,
+        "masks": []
+      },
+      {
+        "id": "7-5",
+        "category": 7,
+        "prompt": "Какое украшение представляет собой цепочку из огоньков?",
+        "answer": "Гирлянда",
+        "image": "",
+        "answerOnly": true,
+        "masks": []
+      },
+      {
+        "id": "7-6",
+        "category": 7,
+        "prompt": "Как называется праздник, который в России отмечают в ночь с 13 на 14 января?",
+        "answer": "Старый Новый год",
+        "image": "",
+        "answerOnly": true,
+        "masks": []
+      },
+      {
+        "id": "7-7",
+        "category": 7,
+        "prompt": "Как называется круглый новогодний цитрус с легко снимающейся кожурой?",
+        "answer": "Мандарин",
+        "image": "",
+        "answerOnly": true,
+        "masks": []
+      },
+      {
+        "id": "7-8",
+        "category": 7,
+        "prompt": "Как называется салат с картофелем, яйцами, горошком и майонезом, частый гость новогоднего стола?",
+        "answer": "Оливье",
+        "image": "",
+        "answerOnly": true,
+        "masks": []
+      },
+      {
+        "id": "7-9",
+        "category": 7,
+        "prompt": "Что принято загадывать под бой курантов?",
+        "answer": "Желание",
+        "image": "",
+        "answerOnly": true,
+        "masks": []
+      },
+      {
+        "id": "7-10",
+        "category": 7,
+        "prompt": "Как называется фигурка с щёлкающей челюстью, герой рождественской сказки Гофмана?",
+        "answer": "Щелкунчик",
+        "image": "",
+        "answerOnly": true,
+        "masks": []
+      },
+      {
+        "id": "7-11",
+        "category": 7,
+        "prompt": "Как называется традиционный праздничный венок из хвойных веток?",
+        "answer": "Рождественский венок",
+        "image": "",
+        "answerOnly": true,
+        "masks": []
+      },
+      {
+        "id": "7-12",
+        "category": 7,
+        "prompt": "Как зовут оленя с красным носом из рождественской легенды?",
+        "answer": "Рудольф",
+        "image": "",
+        "answerOnly": true,
+        "masks": []
+      },
+      {
+        "id": "7-13",
+        "category": 7,
+        "prompt": "Как называется ледяной узор на оконном стекле?",
+        "answer": "Морозный узор (иней)",
+        "image": "",
+        "answerOnly": true,
+        "masks": []
+      },
+      {
+        "id": "7-14",
+        "category": 7,
+        "prompt": "Как называется русский народный головной убор, который часто рисуют на Снегурочке?",
+        "answer": "Кокошник",
+        "image": "",
+        "answerOnly": true,
+        "masks": []
+      },
+      {
+        "id": "7-15",
+        "category": 7,
+        "prompt": "Какой месяц начинает новый календарный год?",
+        "answer": "Январь",
+        "image": "",
+        "answerOnly": true,
+        "masks": []
+      }
+    ],
+    [
+      {
+        "id": "8-0",
+        "category": 8,
+        "prompt": "Что это за предмет?",
+        "answer": "Зубная щётка",
+        "image": "assets/c08-00.webp",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1024,
+        "height": 643
+      },
+      {
+        "id": "8-1",
+        "category": 8,
+        "prompt": "Что это за предмет?",
+        "answer": "Застёжка-молния",
+        "image": "assets/c08-01.webp",
+        "answerOnly": false,
+        "masks": [],
+        "width": 3000,
+        "height": 2000
+      },
+      {
+        "id": "8-2",
+        "category": 8,
+        "prompt": "Что это за предмет?",
+        "answer": "Апельсин",
+        "image": "assets/c08-02.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1600,
+        "height": 1000
+      },
+      {
+        "id": "8-3",
+        "category": 8,
+        "prompt": "Что это за предмет?",
+        "answer": "Кухонная тёрка",
+        "image": "assets/c08-03.webp",
+        "answerOnly": false,
+        "masks": [],
+        "width": 444,
+        "height": 320
+      },
+      {
+        "id": "8-4",
+        "category": 8,
+        "prompt": "Что это за предмет?",
+        "answer": "Микрофон",
+        "image": "assets/c08-04.webp",
+        "answerOnly": false,
+        "masks": [],
+        "width": 800,
+        "height": 618
+      },
+      {
+        "id": "8-5",
+        "category": 8,
+        "prompt": "Что это за предмет?",
+        "answer": "Клавиатура",
+        "image": "assets/c08-05.webp",
+        "answerOnly": false,
+        "masks": [],
+        "width": 2000,
+        "height": 1333
+      },
+      {
+        "id": "8-6",
+        "category": 8,
+        "prompt": "Что это за предмет?",
+        "answer": "Губная помада",
+        "image": "assets/c08-06.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 980,
+        "height": 551
+      },
+      {
+        "id": "8-7",
+        "category": 8,
+        "prompt": "Что это за предмет?",
+        "answer": "Карандаш",
+        "image": "assets/c08-07.webp",
+        "answerOnly": false,
+        "masks": [],
+        "width": 800,
+        "height": 377
+      },
+      {
+        "id": "8-8",
+        "category": 8,
+        "prompt": "Что это за предмет?",
+        "answer": "Ключ",
+        "image": "assets/c08-08.webp",
+        "answerOnly": false,
+        "masks": [],
+        "width": 3000,
+        "height": 2000
+      },
+      {
+        "id": "8-9",
+        "category": 8,
+        "prompt": "Что это за предмет?",
+        "answer": "Пульт",
+        "image": "assets/c08-09.png",
+        "answerOnly": false,
+        "masks": [],
+        "width": 375,
+        "height": 258
+      },
+      {
+        "id": "8-10",
+        "category": 8,
+        "prompt": "Что это за предмет?",
+        "answer": "Кофейное зерно",
+        "image": "assets/c08-10.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1200,
+        "height": 800
+      },
+      {
+        "id": "8-11",
+        "category": 8,
+        "prompt": "Что это за предмет?",
+        "answer": "Липучка",
+        "image": "assets/c08-11.webp",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "id": "8-12",
+        "category": 8,
+        "prompt": "Что это за предмет?",
+        "answer": "Пуговица",
+        "image": "assets/c08-12.webp",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1332,
+        "height": 850
+      },
+      {
+        "id": "8-13",
+        "category": 8,
+        "prompt": "Что это за предмет?",
+        "answer": "Свеча",
+        "image": "assets/c08-13.webp",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1332,
+        "height": 850
+      },
+      {
+        "id": "8-14",
+        "category": 8,
+        "prompt": "Что это за предмет?",
+        "answer": "Пластырь",
+        "image": "assets/c08-14.png",
+        "answerOnly": false,
+        "masks": [],
+        "width": 392,
+        "height": 233
+      },
+      {
+        "id": "8-15",
+        "category": 8,
+        "prompt": "Что это за предмет?",
+        "answer": "Прищепка",
+        "image": "assets/c08-15.png",
+        "answerOnly": false,
+        "masks": [],
+        "width": 349,
+        "height": 313
+      }
+    ],
+    [
+      {
+        "id": "9-0",
+        "category": 9,
+        "prompt": "Назовите предмет мебели.",
+        "answer": "Секретер",
+        "image": "assets/c09-00.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1200,
+        "height": 1200
+      },
+      {
+        "id": "9-1",
+        "category": 9,
+        "prompt": "Назовите предмет мебели.",
+        "answer": "Банкетка",
+        "image": "assets/c09-01.webp",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1623,
+        "height": 1080
+      },
+      {
+        "id": "9-2",
+        "category": 9,
+        "prompt": "Назовите предмет мебели.",
+        "answer": "Консольный столик",
+        "image": "assets/c09-02.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 997,
+        "height": 660
+      },
+      {
+        "id": "9-3",
+        "category": 9,
+        "prompt": "Назовите предмет мебели.",
+        "answer": "Буфет",
+        "image": "assets/c09-03.webp",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1200,
+        "height": 800
+      },
+      {
+        "id": "9-4",
+        "category": 9,
+        "prompt": "Назовите предмет мебели.",
+        "answer": "Сервант",
+        "image": "assets/c09-04.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1200,
+        "height": 800
+      },
+      {
+        "id": "9-5",
+        "category": 9,
+        "prompt": "Назовите предмет мебели.",
+        "answer": "Кушетка",
+        "image": "assets/c09-05.webp",
+        "answerOnly": false,
+        "masks": [],
+        "width": 2000,
+        "height": 1500
+      },
+      {
+        "id": "9-6",
+        "category": 9,
+        "prompt": "Назовите предмет мебели.",
+        "answer": "Тахта",
+        "image": "assets/c09-06.webp",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1958,
+        "height": 911
+      },
+      {
+        "id": "9-7",
+        "category": 9,
+        "prompt": "Назовите предмет мебели.",
+        "answer": "Кресло-мешок",
+        "image": "assets/c09-07.webp",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": "9-8",
+        "category": 9,
+        "prompt": "Назовите предмет мебели.",
+        "answer": "Обувница",
+        "image": "assets/c09-08.webp",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1600,
+        "height": 1600
+      },
+      {
+        "id": "9-9",
+        "category": 9,
+        "prompt": "Назовите предмет мебели.",
+        "answer": "Ширма",
+        "image": "assets/c09-09.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1600,
+        "height": 1600
+      },
+      {
+        "id": "9-10",
+        "category": 9,
+        "prompt": "Назовите предмет мебели.",
+        "answer": "Кухонный остров",
+        "image": "assets/c09-10.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 720,
+        "height": 720
+      },
+      {
+        "id": "9-11",
+        "category": 9,
+        "prompt": "Назовите предмет мебели.",
+        "answer": "Тумба под телевизор",
+        "image": "assets/c09-11.webp",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1500,
+        "height": 1000
+      },
+      {
+        "id": "9-12",
+        "category": 9,
+        "prompt": "Назовите предмет мебели.",
+        "answer": "Кресло-реклайнер",
+        "image": "assets/c09-12.webp",
+        "answerOnly": false,
+        "masks": [],
+        "width": 320,
+        "height": 320
+      },
+      {
+        "id": "9-13",
+        "category": 9,
+        "prompt": "Назовите предмет мебели.",
+        "answer": "Этажерка",
+        "image": "assets/c09-13.webp",
+        "answerOnly": false,
+        "masks": [],
+        "width": 168,
+        "height": 320
+      },
+      {
+        "id": "9-14",
+        "category": 9,
+        "prompt": "Назовите предмет мебели.",
+        "answer": "Стол-трансформер",
+        "image": "assets/c09-14.webp",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1200,
+        "height": 800
+      },
+      {
+        "id": "9-15",
+        "category": 9,
+        "prompt": "Назовите предмет мебели.",
+        "answer": "Садовая скамья",
+        "image": "assets/c09-15.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 4752,
+        "height": 3168
+      }
+    ],
+    [
+      {
+        "id": "10-0",
+        "category": 10,
+        "prompt": "Кому принадлежит этот костюм?",
+        "answer": "Шрек",
+        "image": "assets/c10-00.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 735,
+        "height": 1102
+      },
+      {
+        "id": "10-1",
+        "category": 10,
+        "prompt": "Кому принадлежит этот костюм?",
+        "answer": "Красная Шапочка",
+        "image": "assets/c10-01.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 2560,
+        "height": 2560
+      },
+      {
+        "id": "10-2",
+        "category": 10,
+        "prompt": "Кому принадлежит этот костюм?",
+        "answer": "Мэри Поппинс",
+        "image": "assets/c10-02.png",
+        "answerOnly": false,
+        "masks": [],
+        "width": 757,
+        "height": 700
+      },
+      {
+        "id": "10-3",
+        "category": 10,
+        "prompt": "Кому принадлежит этот костюм?",
+        "answer": "Маленький принц",
+        "image": "assets/c10-03.webp",
+        "answerOnly": false,
+        "masks": [],
+        "width": 960,
+        "height": 960
+      },
+      {
+        "id": "10-4",
+        "category": 10,
+        "prompt": "Кому принадлежит этот костюм?",
+        "answer": "Чарли Чаплин",
+        "image": "assets/c10-04.webp",
+        "answerOnly": false,
+        "masks": [],
+        "width": 900,
+        "height": 1200
+      },
+      {
+        "id": "10-5",
+        "category": 10,
+        "prompt": "Кому принадлежит этот костюм?",
+        "answer": "Марио",
+        "image": "assets/c10-05.webp",
+        "answerOnly": false,
+        "masks": [],
+        "width": 320,
+        "height": 320
+      },
+      {
+        "id": "10-6",
+        "category": 10,
+        "prompt": "Кому принадлежит этот костюм?",
+        "answer": "Элли",
+        "image": "assets/c10-06.png",
+        "answerOnly": false,
+        "masks": [],
+        "width": 235,
+        "height": 432
+      },
+      {
+        "id": "10-7",
+        "category": 10,
+        "prompt": "Кому принадлежит этот костюм?",
+        "answer": "Джеймс Бонд",
+        "image": "assets/c10-07.png",
+        "answerOnly": false,
+        "masks": [],
+        "width": 975,
+        "height": 600
+      },
+      {
+        "id": "10-8",
+        "category": 10,
+        "prompt": "Кому принадлежит этот костюм?",
+        "answer": "Индиана Джонс",
+        "image": "assets/c10-08.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 975,
+        "height": 600
+      },
+      {
+        "id": "10-9",
+        "category": 10,
+        "prompt": "Кому принадлежит этот костюм?",
+        "answer": "Капитан Америка",
+        "image": "assets/c10-09.png",
+        "answerOnly": false,
+        "masks": [],
+        "width": 800,
+        "height": 800
+      },
+      {
+        "id": "10-10",
+        "category": 10,
+        "prompt": "Кому принадлежит этот костюм?",
+        "answer": "Пеппи Длинныйчулок",
+        "image": "assets/c10-10.png",
+        "answerOnly": false,
+        "masks": [],
+        "width": 341,
+        "height": 546
+      },
+      {
+        "id": "10-11",
+        "category": 10,
+        "prompt": "Кому принадлежит этот костюм?",
+        "answer": "Алиса в Стране чудес",
+        "image": "assets/c10-11.webp",
+        "answerOnly": false,
+        "masks": [],
+        "width": 320,
+        "height": 320
+      },
+      {
+        "id": "10-12",
+        "category": 10,
+        "prompt": "Кому принадлежит этот костюм?",
+        "answer": "Снежная королева",
+        "image": "assets/c10-12.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 950,
+        "height": 950
+      },
+      {
+        "id": "10-13",
+        "category": 10,
+        "prompt": "Кому принадлежит этот костюм?",
+        "answer": "Тор",
+        "image": "assets/c10-13.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 800,
+        "height": 800
+      },
+      {
+        "id": "10-14",
+        "category": 10,
+        "prompt": "Кому принадлежит этот костюм?",
+        "answer": "Джинн из Аладдина",
+        "image": "assets/c10-14.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 869,
+        "height": 760
+      },
+      {
+        "id": "10-15",
+        "category": 10,
+        "prompt": "Кому принадлежит этот костюм?",
+        "answer": "Почтальон Печкин",
+        "image": "assets/c10-15.png",
+        "answerOnly": false,
+        "masks": [],
+        "width": 232,
+        "height": 347
+      }
+    ],
+    [
+      {
+        "id": "11-0",
+        "category": 11,
+        "prompt": "У коровы четыре самостоятельных желудка.",
+        "answer": "Ложь. Один желудок с четырьмя отделами.",
+        "image": "",
+        "answerOnly": true,
+        "masks": []
+      },
+      {
+        "id": "11-1",
+        "category": 11,
+        "prompt": "Молоко содержит кальций.",
+        "answer": "Правда.",
+        "image": "",
+        "answerOnly": true,
+        "masks": []
+      },
+      {
+        "id": "11-2",
+        "category": 11,
+        "prompt": "Сливки содержат больше жира, чем обычное молоко.",
+        "answer": "Правда.",
+        "image": "",
+        "answerOnly": true,
+        "masks": []
+      },
+      {
+        "id": "11-3",
+        "category": 11,
+        "prompt": "Сыр всегда делают только из коровьего молока.",
+        "answer": "Ложь. Также используют козье, овечье и другое молоко.",
+        "image": "",
+        "answerOnly": true,
+        "masks": []
+      },
+      {
+        "id": "11-4",
+        "category": 11,
+        "prompt": "Пастеризация и замораживание — одно и то же.",
+        "answer": "Ложь. Пастеризация — тепловая обработка.",
+        "image": "",
+        "answerOnly": true,
+        "masks": []
+      },
+      {
+        "id": "11-5",
+        "category": 11,
+        "prompt": "Коровы могут узнавать знакомых животных.",
+        "answer": "Правда.",
+        "image": "",
+        "answerOnly": true,
+        "masks": []
+      },
+      {
+        "id": "11-6",
+        "category": 11,
+        "prompt": "Кефир получают с помощью микроорганизмов.",
+        "answer": "Правда.",
+        "image": "",
+        "answerOnly": true,
+        "masks": []
+      },
+      {
+        "id": "11-7",
+        "category": 11,
+        "prompt": "Молоко всех коров абсолютно одинаково по составу.",
+        "answer": "Ложь. Состав меняется.",
+        "image": "",
+        "answerOnly": true,
+        "masks": []
+      },
+      {
+        "id": "11-8",
+        "category": 11,
+        "prompt": "Лактоза — это молочный сахар.",
+        "answer": "Правда.",
+        "image": "",
+        "answerOnly": true,
+        "masks": []
+      },
+      {
+        "id": "11-9",
+        "category": 11,
+        "prompt": "После удаления лактозы молоко перестаёт содержать белок.",
+        "answer": "Ложь. Белок может сохраняться.",
+        "image": "",
+        "answerOnly": true,
+        "masks": []
+      },
+      {
+        "id": "11-10",
+        "category": 11,
+        "prompt": "Молоко можно разделить на сливки и обезжиренную часть с помощью сепаратора.",
+        "answer": "Правда.",
+        "image": "",
+        "answerOnly": true,
+        "masks": []
+      },
+      {
+        "id": "11-11",
+        "category": 11,
+        "prompt": "Коровы относятся к жвачным животным.",
+        "answer": "Правда.",
+        "image": "",
+        "answerOnly": true,
+        "masks": []
+      },
+      {
+        "id": "11-12",
+        "category": 11,
+        "prompt": "Цвет сливочного масла всегда одинаков.",
+        "answer": "Ложь. Цвет зависит в том числе от рациона животных.",
+        "image": "",
+        "answerOnly": true,
+        "masks": []
+      },
+      {
+        "id": "11-13",
+        "category": 11,
+        "prompt": "В йогурте при изготовлении используются бактерии.",
+        "answer": "Правда.",
+        "image": "",
+        "answerOnly": true,
+        "masks": []
+      },
+      {
+        "id": "11-14",
+        "category": 11,
+        "prompt": "Содержание воды в молоке меньше 10 процентов.",
+        "answer": "Ложь. Вода составляет большую часть молока.",
+        "image": "",
+        "answerOnly": true,
+        "masks": []
+      },
+      {
+        "id": "11-15",
+        "category": 11,
+        "prompt": "Существуют экспресс-тесты для выявления антибиотиков в молоке.",
+        "answer": "Правда. Например, 4Sensor.",
+        "image": "",
+        "answerOnly": true,
+        "masks": []
+      }
+    ],
+    [
+      {
+        "id": "12-0",
+        "category": 12,
+        "prompt": "Назовите приложение.",
+        "answer": "VK",
+        "image": "assets/c12-00.webp",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1920,
+        "height": 1920
+      },
+      {
+        "id": "12-1",
+        "category": 12,
+        "prompt": "Назовите приложение.",
+        "answer": "Яндекс Карты",
+        "image": "assets/c12-01.webp",
+        "answerOnly": false,
+        "masks": [],
+        "width": 256,
+        "height": 320
+      },
+      {
+        "id": "12-2",
+        "category": 12,
+        "prompt": "Назовите приложение.",
+        "answer": "2ГИС",
+        "image": "assets/c12-02.webp",
+        "answerOnly": false,
+        "masks": [],
+        "width": 480,
+        "height": 270
+      },
+      {
+        "id": "12-3",
+        "category": 12,
+        "prompt": "Назовите приложение.",
+        "answer": "Ozon",
+        "image": "assets/c12-03.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1600,
+        "height": 900
+      },
+      {
+        "id": "12-4",
+        "category": 12,
+        "prompt": "Назовите приложение.",
+        "answer": "Wildberries",
+        "image": "assets/c12-04.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1200,
+        "height": 1200
+      },
+      {
+        "id": "12-5",
+        "category": 12,
+        "prompt": "Назовите приложение.",
+        "answer": "Авито",
+        "image": "assets/c12-05.png",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1200,
+        "height": 1200
+      },
+      {
+        "id": "12-6",
+        "category": 12,
+        "prompt": "Назовите приложение.",
+        "answer": "Госуслуги",
+        "image": "assets/c12-06.webp",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1502,
+        "height": 859
+      },
+      {
+        "id": "12-7",
+        "category": 12,
+        "prompt": "Назовите приложение.",
+        "answer": "Яндекс Go",
+        "image": "assets/c12-07.webp",
+        "answerOnly": false,
+        "masks": [],
+        "width": 320,
+        "height": 320
+      },
+      {
+        "id": "12-8",
+        "category": 12,
+        "prompt": "Назовите приложение.",
+        "answer": "СберБанк Онлайн",
+        "image": "assets/c12-08.png",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1545,
+        "height": 1544
+      },
+      {
+        "id": "12-9",
+        "category": 12,
+        "prompt": "Назовите приложение.",
+        "answer": "Microsoft Teams",
+        "image": "assets/c12-09.webp",
+        "answerOnly": false,
+        "masks": [],
+        "width": 344,
+        "height": 320
+      },
+      {
+        "id": "12-10",
+        "category": 12,
+        "prompt": "Назовите приложение.",
+        "answer": "Figma",
+        "image": "assets/c12-10.webp",
+        "answerOnly": false,
+        "masks": [],
+        "width": 320,
+        "height": 320
+      },
+      {
+        "id": "12-11",
+        "category": 12,
+        "prompt": "Назовите приложение.",
+        "answer": "Canva",
+        "image": "assets/c12-11.webp",
+        "answerOnly": false,
+        "masks": [],
+        "width": 320,
+        "height": 320
+      },
+      {
+        "id": "12-12",
+        "category": 12,
+        "prompt": "Назовите приложение.",
+        "answer": "Notion",
+        "image": "assets/c12-12.webp",
+        "answerOnly": false,
+        "masks": [],
+        "width": 307,
+        "height": 320
+      },
+      {
+        "id": "12-13",
+        "category": 12,
+        "prompt": "Назовите приложение.",
+        "answer": "Google Maps",
+        "image": "assets/c12-13.webp",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1920,
+        "height": 1920
+      },
+      {
+        "id": "12-14",
+        "category": 12,
+        "prompt": "Назовите приложение.",
+        "answer": "Google Photos",
+        "image": "assets/c12-14.webp",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "id": "12-15",
+        "category": 12,
+        "prompt": "Назовите приложение.",
+        "answer": "CapCut",
+        "image": "assets/c12-15.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 736,
+        "height": 736
+      },
+      {
+        "id": "12-16",
+        "category": 12,
+        "prompt": "Назовите приложение.",
+        "answer": "Microsoft Excel",
+        "image": "assets/c12-16.webp",
+        "answerOnly": false,
+        "masks": [],
+        "width": 349,
+        "height": 320
+      },
+      {
+        "id": "12-17",
+        "category": 12,
+        "prompt": "Назовите приложение.",
+        "answer": "Почта России",
+        "image": "assets/c12-17.png",
+        "answerOnly": false,
+        "masks": [],
+        "width": 395,
+        "height": 337
+      }
+    ],
+    [
+      {
+        "id": "13-0",
+        "category": 13,
+        "prompt": "Назовите зарубежный мультфильм.",
+        "answer": "Король Лев",
+        "image": "assets/c13-00.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1600,
+        "height": 900
+      },
+      {
+        "id": "13-1",
+        "category": 13,
+        "prompt": "Назовите зарубежный мультфильм.",
+        "answer": "Аладдин (1992)",
+        "image": "assets/c13-01.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1024,
+        "height": 609
+      },
+      {
+        "id": "13-2",
+        "category": 13,
+        "prompt": "Назовите зарубежный мультфильм.",
+        "answer": "Русалочка (1989)",
+        "image": "assets/c13-02.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1600,
+        "height": 1136
+      },
+      {
+        "id": "13-3",
+        "category": 13,
+        "prompt": "Назовите зарубежный мультфильм.",
+        "answer": "Красавица и Чудовище (1991)",
+        "image": "assets/c13-03.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1920,
+        "height": 1200
+      },
+      {
+        "id": "13-4",
+        "category": 13,
+        "prompt": "Назовите зарубежный мультфильм.",
+        "answer": "Мулан (1998)",
+        "image": "assets/c13-04.jpeg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1024,
+        "height": 400
+      },
+      {
+        "id": "13-5",
+        "category": 13,
+        "prompt": "Назовите зарубежный мультфильм.",
+        "answer": "Геркулес (1997)",
+        "image": "assets/c13-05.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 932,
+        "height": 696
+      },
+      {
+        "id": "13-6",
+        "category": 13,
+        "prompt": "Назовите зарубежный мультфильм.",
+        "answer": "Покахонтас",
+        "image": "assets/c13-06.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1920,
+        "height": 1200
+      },
+      {
+        "id": "13-7",
+        "category": 13,
+        "prompt": "Назовите зарубежный мультфильм.",
+        "answer": "Рапунцель — Запутанная история",
+        "image": "assets/c13-07.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1153,
+        "height": 865
+      },
+      {
+        "id": "13-8",
+        "category": 13,
+        "prompt": "Назовите зарубежный мультфильм.",
+        "answer": "Моана",
+        "image": "assets/c13-08.webp",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1000,
+        "height": 667
+      },
+      {
+        "id": "13-9",
+        "category": 13,
+        "prompt": "Назовите зарубежный мультфильм.",
+        "answer": "Энканто",
+        "image": "assets/c13-09.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1500,
+        "height": 1000
+      },
+      {
+        "id": "13-10",
+        "category": 13,
+        "prompt": "Назовите зарубежный мультфильм.",
+        "answer": "Коко",
+        "image": "assets/c13-10.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1200,
+        "height": 800
+      },
+      {
+        "id": "13-11",
+        "category": 13,
+        "prompt": "Назовите зарубежный мультфильм.",
+        "answer": "Душа",
+        "image": "assets/c13-11.png",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1162,
+        "height": 610
+      },
+      {
+        "id": "13-12",
+        "category": 13,
+        "prompt": "Назовите зарубежный мультфильм.",
+        "answer": "Лука",
+        "image": "assets/c13-12.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1200,
+        "height": 600
+      },
+      {
+        "id": "13-13",
+        "category": 13,
+        "prompt": "Назовите зарубежный мультфильм.",
+        "answer": "В поисках Дори",
+        "image": "assets/c13-13.webp",
+        "answerOnly": false,
+        "masks": [],
+        "width": 2049,
+        "height": 1153
+      },
+      {
+        "id": "13-14",
+        "category": 13,
+        "prompt": "Назовите зарубежный мультфильм.",
+        "answer": "Гадкий Я",
+        "image": "assets/c13-14.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1500,
+        "height": 766
+      },
+      {
+        "id": "13-15",
+        "category": 13,
+        "prompt": "Назовите зарубежный мультфильм.",
+        "answer": "Миньоны",
+        "image": "assets/c13-15.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1500,
+        "height": 844
+      },
+      {
+        "id": "13-16",
+        "category": 13,
+        "prompt": "Назовите зарубежный мультфильм.",
+        "answer": "Монстры на каникулах",
+        "image": "assets/c13-16.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1500,
+        "height": 810
+      },
+      {
+        "id": "13-17",
+        "category": 13,
+        "prompt": "Назовите зарубежный мультфильм.",
+        "answer": "Тайная жизнь домашних животных",
+        "image": "assets/c13-17.webp",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1920,
+        "height": 1038
+      }
+    ],
+    [
+      {
+        "id": "14-0",
+        "category": 14,
+        "prompt": "Красная площадь, Кремль и головной офис ТИАН-Трейд.",
+        "answer": "Москва",
+        "image": "",
+        "answerOnly": true,
+        "masks": []
+      },
+      {
+        "id": "14-1",
+        "category": 14,
+        "prompt": "Дымковская игрушка и Вятка.",
+        "answer": "Киров",
+        "image": "",
+        "answerOnly": true,
+        "masks": []
+      },
+      {
+        "id": "14-2",
+        "category": 14,
+        "prompt": "Мечеть Кул-Шариф и башня Сююмбике.",
+        "answer": "Казань",
+        "image": "",
+        "answerOnly": true,
+        "masks": []
+      },
+      {
+        "id": "14-3",
+        "category": 14,
+        "prompt": "Эрмитаж, Нева и разводные мосты.",
+        "answer": "Санкт-Петербург",
+        "image": "",
+        "answerOnly": true,
+        "masks": []
+      },
+      {
+        "id": "14-4",
+        "category": 14,
+        "prompt": "Мамаев курган и монумент «Родина-мать зовёт!».",
+        "answer": "Волгоград",
+        "image": "",
+        "answerOnly": true,
+        "masks": []
+      },
+      {
+        "id": "14-5",
+        "category": 14,
+        "prompt": "Золотые ворота и Успенский собор — памятники древнерусской архитектуры.",
+        "answer": "Владимир",
+        "image": "",
+        "answerOnly": true,
+        "masks": []
+      },
+      {
+        "id": "14-6",
+        "category": 14,
+        "prompt": "Нижегородская Стрелка, слияние Оки и Волги.",
+        "answer": "Нижний Новгород",
+        "image": "",
+        "answerOnly": true,
+        "masks": []
+      },
+      {
+        "id": "14-7",
+        "category": 14,
+        "prompt": "На набережной Белой стоит памятник Салавату Юлаеву.",
+        "answer": "Уфа",
+        "image": "",
+        "answerOnly": true,
+        "masks": []
+      },
+      {
+        "id": "14-8",
+        "category": 14,
+        "prompt": "Город на Каме, известный скульптурой «Пермяк солёные уши».",
+        "answer": "Пермь",
+        "image": "",
+        "answerOnly": true,
+        "masks": []
+      },
+      {
+        "id": "14-9",
+        "category": 14,
+        "prompt": "Город на реке Исеть, где находится знаменитый Ельцин Центр.",
+        "answer": "Екатеринбург",
+        "image": "",
+        "answerOnly": true,
+        "masks": []
+      },
+      {
+        "id": "14-10",
+        "category": 14,
+        "prompt": "Театр оперы и балета на площади Ленина; крупнейший город Сибири по населению.",
+        "answer": "Новосибирск",
+        "image": "",
+        "answerOnly": true,
+        "masks": []
+      },
+      {
+        "id": "14-11",
+        "category": 14,
+        "prompt": "Город на Кубани, прежде называвшийся Екатеринодаром.",
+        "answer": "Краснодар",
+        "image": "",
+        "answerOnly": true,
+        "masks": []
+      },
+      {
+        "id": "14-12",
+        "category": 14,
+        "prompt": "Город на реке Суре, где работает уникальный Музей одной картины.",
+        "answer": "Пенза",
+        "image": "",
+        "answerOnly": true,
+        "masks": []
+      },
+      {
+        "id": "14-13",
+        "category": 14,
+        "prompt": "Город у Дона, который называют южными воротами России.",
+        "answer": "Ростов-на-Дону",
+        "image": "",
+        "answerOnly": true,
+        "masks": []
+      },
+      {
+        "id": "14-14",
+        "category": 14,
+        "prompt": "Котёнок с улицы Лизюкова и река с названием самого города.",
+        "answer": "Воронеж",
+        "image": "",
+        "answerOnly": true,
+        "masks": []
+      },
+      {
+        "id": "14-15",
+        "category": 14,
+        "prompt": "Город на Енисее, возле национального парка «Столбы».",
+        "answer": "Красноярск",
+        "image": "",
+        "answerOnly": true,
+        "masks": []
+      }
+    ],
+    [
+      {
+        "id": "15-0",
+        "category": 15,
+        "prompt": "Угадайте продукт в разрезе.",
+        "answer": "Лимон",
+        "image": "assets/c15-00.webp",
+        "answerOnly": false,
+        "masks": [],
+        "width": 740,
+        "height": 638
+      },
+      {
+        "id": "15-1",
+        "category": 15,
+        "prompt": "Угадайте продукт в разрезе.",
+        "answer": "Груша",
+        "image": "assets/c15-01.webp",
+        "answerOnly": false,
+        "masks": [],
+        "width": 240,
+        "height": 320
+      },
+      {
+        "id": "15-2",
+        "category": 15,
+        "prompt": "Угадайте продукт в разрезе.",
+        "answer": "Клубника",
+        "image": "assets/c15-02.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 800,
+        "height": 514
+      },
+      {
+        "id": "15-3",
+        "category": 15,
+        "prompt": "Угадайте продукт в разрезе.",
+        "answer": "Персик",
+        "image": "assets/c15-03.webp",
+        "answerOnly": false,
+        "masks": [],
+        "width": 320,
+        "height": 320
+      },
+      {
+        "id": "15-4",
+        "category": 15,
+        "prompt": "Угадайте продукт в разрезе.",
+        "answer": "Слива",
+        "image": "assets/c15-04.webp",
+        "answerOnly": false,
+        "masks": [],
+        "width": 2048,
+        "height": 2048
+      },
+      {
+        "id": "15-5",
+        "category": 15,
+        "prompt": "Угадайте продукт в разрезе.",
+        "answer": "Инжир",
+        "image": "assets/c15-05.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 736,
+        "height": 787
+      },
+      {
+        "id": "15-6",
+        "category": 15,
+        "prompt": "Угадайте продукт в разрезе.",
+        "answer": "Маракуйя",
+        "image": "assets/c15-06.webp",
+        "answerOnly": false,
+        "masks": [],
+        "width": 322,
+        "height": 320
+      },
+      {
+        "id": "15-7",
+        "category": 15,
+        "prompt": "Угадайте продукт в разрезе.",
+        "answer": "Помидор",
+        "image": "assets/c15-07.webp",
+        "answerOnly": false,
+        "masks": [],
+        "width": 2218,
+        "height": 2216
+      },
+      {
+        "id": "15-8",
+        "category": 15,
+        "prompt": "Угадайте продукт в разрезе.",
+        "answer": "Огурец",
+        "image": "assets/c15-08.webp",
+        "answerOnly": false,
+        "masks": [],
+        "width": 326,
+        "height": 320
+      },
+      {
+        "id": "15-9",
+        "category": 15,
+        "prompt": "Угадайте продукт в разрезе.",
+        "answer": "Болгарский перец",
+        "image": "assets/c15-09.png",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1145,
+        "height": 994
+      },
+      {
+        "id": "15-10",
+        "category": 15,
+        "prompt": "Угадайте продукт в разрезе.",
+        "answer": "Баклажан",
+        "image": "assets/c15-10.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1100,
+        "height": 846
+      },
+      {
+        "id": "15-11",
+        "category": 15,
+        "prompt": "Угадайте продукт в разрезе.",
+        "answer": "Свёкла",
+        "image": "assets/c15-11.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1000,
+        "height": 966
+      },
+      {
+        "id": "15-12",
+        "category": 15,
+        "prompt": "Угадайте продукт в разрезе.",
+        "answer": "Морковь",
+        "image": "assets/c15-12.webp",
+        "answerOnly": false,
+        "masks": [],
+        "width": 315,
+        "height": 320
+      },
+      {
+        "id": "15-13",
+        "category": 15,
+        "prompt": "Угадайте продукт в разрезе.",
+        "answer": "Круассан",
+        "image": "assets/c15-13.webp",
+        "answerOnly": false,
+        "masks": [],
+        "width": 3000,
+        "height": 2000
+      },
+      {
+        "id": "15-14",
+        "category": 15,
+        "prompt": "Угадайте продукт в разрезе.",
+        "answer": "Чизкейк",
+        "image": "assets/c15-14.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 640,
+        "height": 479
+      },
+      {
+        "id": "15-15",
+        "category": 15,
+        "prompt": "Угадайте продукт в разрезе.",
+        "answer": "Эклер",
+        "image": "assets/c15-15.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 750,
+        "height": 660
+      }
+    ],
+    [
+      {
+        "id": "16-0",
+        "category": 16,
+        "prompt": "Назовите сладость.",
+        "answer": "Коровка",
+        "image": "assets/c16-00.jpeg",
+        "answerOnly": false,
+        "masks": [
+          [
+            0.1145,
+            0.18293,
+            0.74046,
+            0.15854
+          ]
+        ],
+        "width": 800,
+        "height": 1500
+      },
+      {
+        "id": "16-1",
+        "category": 16,
+        "prompt": "Назовите сладость.",
+        "answer": "Красная Шапочка",
+        "image": "assets/c16-01.jpg",
+        "answerOnly": false,
+        "masks": [
+          [
+            0.35772,
+            0.52439,
+            0.28049,
+            0.19512
+          ]
+        ],
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": "16-2",
+        "category": 16,
+        "prompt": "Назовите сладость.",
+        "answer": "Мишка косолапый",
+        "image": "assets/c16-02.webp",
+        "answerOnly": false,
+        "masks": [
+          [
+            0.256,
+            0.77642,
+            0.496,
+            0.15854
+          ],
+          [
+            0.348,
+            0.08943,
+            0.296,
+            0.17073
+          ]
+        ],
+        "width": 1080,
+        "height": 1064
+      },
+      {
+        "id": "16-3",
+        "category": 16,
+        "prompt": "Назовите сладость.",
+        "answer": "Кара-Кум",
+        "image": "assets/c16-03.jpg",
+        "answerOnly": false,
+        "masks": [
+          [
+            0.1,
+            0.16379,
+            0.17273,
+            0.62931
+          ],
+          [
+            0.35152,
+            0.63793,
+            0.38182,
+            0.26724
+          ],
+          [
+            0.74848,
+            0.19828,
+            0.17576,
+            0.58621
+          ]
+        ],
+        "width": 2000,
+        "height": 704
+      },
+      {
+        "id": "16-4",
+        "category": 16,
+        "prompt": "Назовите сладость.",
+        "answer": "Белочка",
+        "image": "assets/c16-04.webp",
+        "answerOnly": false,
+        "masks": [
+          [
+            0.29268,
+            0.20732,
+            0.43496,
+            0.1626
+          ],
+          [
+            0.4065,
+            0.10976,
+            0.22764,
+            0.08943
+          ]
+        ],
+        "width": 1646,
+        "height": 1646
+      },
+      {
+        "id": "16-5",
+        "category": 16,
+        "prompt": "Назовите сладость.",
+        "answer": "Птичье молоко",
+        "image": "assets/c16-05.jpg",
+        "answerOnly": false,
+        "masks": [
+          [
+            0.17073,
+            0.18699,
+            0.38211,
+            0.20325
+          ],
+          [
+            0.06098,
+            0.49187,
+            0.34959,
+            0.1748
+          ]
+        ],
+        "width": 1024,
+        "height": 1024
+      },
+      {
+        "id": "16-6",
+        "category": 16,
+        "prompt": "Назовите сладость.",
+        "answer": "Вдохновение",
+        "image": "assets/c16-06.webp",
+        "answerOnly": false,
+        "masks": [
+          [
+            0.23958,
+            0.29675,
+            0.52083,
+            0.36992
+          ]
+        ],
+        "width": 374,
+        "height": 320
+      },
+      {
+        "id": "16-7",
+        "category": 16,
+        "prompt": "Назовите сладость.",
+        "answer": "Россия — щедрая душа",
+        "image": "assets/c16-07.webp",
+        "answerOnly": false,
+        "masks": [
+          [
+            0.35366,
+            0.18699,
+            0.33333,
+            0.21138
+          ]
+        ],
+        "width": 1600,
+        "height": 1600
+      },
+      {
+        "id": "16-8",
+        "category": 16,
+        "prompt": "Назовите сладость.",
+        "answer": "Бабаевский",
+        "image": "assets/c16-08.webp",
+        "answerOnly": false,
+        "masks": [
+          [
+            0.10606,
+            0.15,
+            0.78788,
+            0.38125
+          ]
+        ],
+        "width": 480,
+        "height": 232
+      },
+      {
+        "id": "16-9",
+        "category": 16,
+        "prompt": "Назовите сладость.",
+        "answer": "Воздушный",
+        "image": "assets/c16-09.webp",
+        "answerOnly": false,
+        "masks": [
+          [
+            0.34553,
+            0.13008,
+            0.32114,
+            0.12195
+          ]
+        ],
+        "width": 1200,
+        "height": 1200
+      },
+      {
+        "id": "16-10",
+        "category": 16,
+        "prompt": "Назовите сладость.",
+        "answer": "Nesquik",
+        "image": "assets/c16-10.webp",
+        "answerOnly": false,
+        "masks": [
+          [
+            0.28862,
+            0.36585,
+            0.41057,
+            0.22764
+          ]
+        ],
+        "width": 1500,
+        "height": 1500
+      },
+      {
+        "id": "16-11",
+        "category": 16,
+        "prompt": "Назовите сладость.",
+        "answer": "Choco Pie",
+        "image": "assets/c16-11.webp",
+        "answerOnly": false,
+        "masks": [
+          [
+            0.0,
+            0.14228,
+            0.88618,
+            0.29268
+          ],
+          [
+            0.04065,
+            0.52439,
+            0.28049,
+            0.1626
+          ],
+          [
+            0.9065,
+            0.38618,
+            0.0935,
+            0.38618
+          ]
+        ],
+        "width": 1500,
+        "height": 1500
+      },
+      {
+        "id": "16-12",
+        "category": 16,
+        "prompt": "Назовите сладость.",
+        "answer": "Трюфель (Рот Фронт)",
+        "image": "assets/c16-12.jpg",
+        "answerOnly": false,
+        "masks": [
+          [
+            0.24082,
+            0.4065,
+            0.45714,
+            0.19512
+          ]
+        ],
+        "width": 1054,
+        "height": 1058
+      },
+      {
+        "id": "16-13",
+        "category": 16,
+        "prompt": "Назовите сладость.",
+        "answer": "Kinder Country",
+        "image": "assets/c16-13.webp",
+        "answerOnly": false,
+        "masks": [
+          [
+            0.33333,
+            0.1626,
+            0.34959,
+            0.1748
+          ]
+        ],
+        "width": 1280,
+        "height": 1280
+      },
+      {
+        "id": "16-14",
+        "category": 16,
+        "prompt": "Назовите сладость.",
+        "answer": "Toffifee",
+        "image": "assets/c16-14.png",
+        "answerOnly": false,
+        "masks": [
+          [
+            0.08182,
+            0.06584,
+            0.82121,
+            0.43621
+          ],
+          [
+            0.25758,
+            0.83128,
+            0.23636,
+            0.10288
+          ]
+        ],
+        "width": 1280,
+        "height": 943
+      },
+      {
+        "id": "16-15",
+        "category": 16,
+        "prompt": "Назовите сладость.",
+        "answer": "M&M’s",
+        "image": "assets/c16-15.jpg",
+        "answerOnly": false,
+        "masks": [
+          [
+            0.06098,
+            0.49187,
+            0.43089,
+            0.24797
+          ]
+        ],
+        "width": 800,
+        "height": 800
+      }
+    ],
+    [
+      {
+        "id": "17-0",
+        "category": 17,
+        "prompt": "Кто по профессии использует: фонендоскоп, термометр для животных и инструменты для осмотра?",
+        "answer": "Ветеринар",
+        "image": "",
+        "answerOnly": false,
+        "masks": []
+      },
+      {
+        "id": "17-1",
+        "category": 17,
+        "prompt": "Кто по профессии использует: микроскоп, пробирки и пипетки для исследования образцов?",
+        "answer": "Лаборант",
+        "image": "",
+        "answerOnly": false,
+        "masks": []
+      },
+      {
+        "id": "17-2",
+        "category": 17,
+        "prompt": "Кто по профессии использует: мультиметр, индикатор напряжения и изолированные отвёртки?",
+        "answer": "Электрик",
+        "image": "",
+        "answerOnly": false,
+        "masks": []
+      },
+      {
+        "id": "17-3",
+        "category": 17,
+        "prompt": "Кто по профессии использует: теодолит, нивелир и измерительную рейку?",
+        "answer": "Геодезист",
+        "image": "",
+        "answerOnly": false,
+        "masks": []
+      },
+      {
+        "id": "17-4",
+        "category": 17,
+        "prompt": "Кто по профессии использует: кисточки, лопатку и сито для раскопок древностей?",
+        "answer": "Археолог",
+        "image": "",
+        "answerOnly": false,
+        "masks": []
+      },
+      {
+        "id": "17-5",
+        "category": 17,
+        "prompt": "Кто по профессии использует: графический планшет, цветовые палитры и программы для создания визуалов?",
+        "answer": "Графический дизайнер",
+        "image": "",
+        "answerOnly": false,
+        "masks": []
+      },
+      {
+        "id": "17-6",
+        "category": 17,
+        "prompt": "Кто по профессии использует: чертежи зданий, масштабную линейку и макеты?",
+        "answer": "Архитектор",
+        "image": "",
+        "answerOnly": false,
+        "masks": []
+      },
+      {
+        "id": "17-7",
+        "category": 17,
+        "prompt": "Кто по профессии использует: защитную маску, сварочный аппарат и электроды?",
+        "answer": "Сварщик",
+        "image": "",
+        "answerOnly": false,
+        "masks": []
+      },
+      {
+        "id": "17-8",
+        "category": 17,
+        "prompt": "Кто по профессии использует: нотную тетрадь, метроном и музыкальные инструменты?",
+        "answer": "Музыкант",
+        "image": "",
+        "answerOnly": false,
+        "masks": []
+      },
+      {
+        "id": "17-9",
+        "category": 17,
+        "prompt": "Кто по профессии использует: секатор, флористическую губку и ленты для букетов?",
+        "answer": "Флорист",
+        "image": "",
+        "answerOnly": false,
+        "masks": []
+      },
+      {
+        "id": "17-10",
+        "category": 17,
+        "prompt": "Кто по профессии использует: кондитерский мешок, венчик и формы для тортов?",
+        "answer": "Кондитер",
+        "image": "",
+        "answerOnly": false,
+        "masks": []
+      },
+      {
+        "id": "17-11",
+        "category": 17,
+        "prompt": "Кто по профессии использует: кофемашину, холдер и темпер?",
+        "answer": "Бариста",
+        "image": "",
+        "answerOnly": false,
+        "masks": []
+      },
+      {
+        "id": "17-12",
+        "category": 17,
+        "prompt": "Кто по профессии использует: лупу, миниатюрные отвёртки и пинцет для ремонта механизмов часов?",
+        "answer": "Часовщик",
+        "image": "",
+        "answerOnly": false,
+        "masks": []
+      },
+      {
+        "id": "17-13",
+        "category": 17,
+        "prompt": "Кто по профессии использует: ювелирную лупу, щипцы и горелку для обработки драгоценных металлов?",
+        "answer": "Ювелир",
+        "image": "",
+        "answerOnly": false,
+        "masks": []
+      },
+      {
+        "id": "17-14",
+        "category": 17,
+        "prompt": "Кто по профессии использует: сантиметровую ленту, ткань и швейную машину?",
+        "answer": "Портной",
+        "image": "",
+        "answerOnly": false,
+        "masks": []
+      },
+      {
+        "id": "17-15",
+        "category": 17,
+        "prompt": "Кто по профессии использует: страховочную верёвку, каску и оборудование для эвакуации людей?",
+        "answer": "Спасатель",
+        "image": "",
+        "answerOnly": false,
+        "masks": []
+      },
+      {
+        "id": "17-16",
+        "category": 17,
+        "prompt": "Кто по профессии использует: каталог, читательские формуляры и книжные стеллажи?",
+        "answer": "Библиотекарь",
+        "image": "",
+        "answerOnly": false,
+        "masks": []
+      },
+      {
+        "id": "17-17",
+        "category": 17,
+        "prompt": "Кто по профессии использует: почтовую сумку, конверты и извещения о доставке?",
+        "answer": "Почтальон",
+        "image": "",
+        "answerOnly": false,
+        "masks": []
+      },
+      {
+        "id": "17-18",
+        "category": 17,
+        "prompt": "Кто по профессии использует: строительный уровень, мастерок и рулетку?",
+        "answer": "Строитель",
+        "image": "",
+        "answerOnly": false,
+        "masks": []
+      },
+      {
+        "id": "17-19",
+        "category": 17,
+        "prompt": "Кто по профессии использует: вилочный погрузчик, поддоны и складские стеллажи?",
+        "answer": "Водитель погрузчика",
+        "image": "",
+        "answerOnly": false,
+        "masks": []
+      }
+    ],
+    [
+      {
+        "id": "18-0",
+        "category": 18,
+        "prompt": "Назовите дорожный знак.",
+        "answer": "Уступите дорогу",
+        "image": "assets/c18-00.png",
+        "answerOnly": false,
+        "masks": [],
+        "width": 944,
+        "height": 531
+      },
+      {
+        "id": "18-1",
+        "category": 18,
+        "prompt": "Назовите дорожный знак.",
+        "answer": "Главная дорога",
+        "image": "assets/c18-01.webp",
+        "answerOnly": false,
+        "masks": [],
+        "width": 320,
+        "height": 320
+      },
+      {
+        "id": "18-2",
+        "category": 18,
+        "prompt": "Назовите дорожный знак.",
+        "answer": "Конец главной дороги",
+        "image": "assets/c18-02.webp",
+        "answerOnly": false,
+        "masks": [],
+        "width": 320,
+        "height": 320
+      },
+      {
+        "id": "18-3",
+        "category": 18,
+        "prompt": "Назовите дорожный знак.",
+        "answer": "Обгон запрещён",
+        "image": "assets/c18-03.webp",
+        "answerOnly": false,
+        "masks": [],
+        "width": 480,
+        "height": 270
+      },
+      {
+        "id": "18-4",
+        "category": 18,
+        "prompt": "Назовите дорожный знак.",
+        "answer": "Остановка запрещена",
+        "image": "assets/c18-04.jpg",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1400,
+        "height": 800
+      },
+      {
+        "id": "18-5",
+        "category": 18,
+        "prompt": "Назовите дорожный знак.",
+        "answer": "Стоянка запрещена",
+        "image": "assets/c18-05.webp",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1000,
+        "height": 666
+      },
+      {
+        "id": "18-6",
+        "category": 18,
+        "prompt": "Назовите дорожный знак.",
+        "answer": "Движение запрещено",
+        "image": "assets/c18-06.webp",
+        "answerOnly": false,
+        "masks": [],
+        "width": 800,
+        "height": 800
+      },
+      {
+        "id": "18-7",
+        "category": 18,
+        "prompt": "Назовите дорожный знак.",
+        "answer": "Поворот направо запрещён",
+        "image": "assets/c18-07.webp",
+        "answerOnly": false,
+        "masks": [],
+        "width": 278,
+        "height": 278
+      },
+      {
+        "id": "18-8",
+        "category": 18,
+        "prompt": "Назовите дорожный знак.",
+        "answer": "Разворот запрещён",
+        "image": "assets/c18-08.webp",
+        "answerOnly": false,
+        "masks": [],
+        "width": 320,
+        "height": 320
+      },
+      {
+        "id": "18-9",
+        "category": 18,
+        "prompt": "Назовите дорожный знак.",
+        "answer": "Круговое движение",
+        "image": "assets/c18-09.png",
+        "answerOnly": false,
+        "masks": [],
+        "width": 1096,
+        "height": 750
+      },
+      {
+        "id": "18-10",
+        "category": 18,
+        "prompt": "Назовите дорожный знак.",
+        "answer": "Движение направо",
+        "image": "assets/c18-10.webp",
+        "answerOnly": false,
+        "masks": [],
+        "width": 358,
+        "height": 320
+      },
+      {
+        "id": "18-11",
+        "category": 18,
+        "prompt": "Назовите дорожный знак.",
+        "answer": "Место остановки автобуса и троллейбуса",
+        "image": "assets/c18-11.webp",
+        "answerOnly": false,
+        "masks": [],
+        "width": 319,
+        "height": 320
+      },
+      {
+        "id": "18-12",
+        "category": 18,
+        "prompt": "Назовите дорожный знак.",
+        "answer": "Подземный пешеходный переход",
+        "image": "assets/c18-12.webp",
+        "answerOnly": false,
+        "masks": [],
+        "width": 320,
+        "height": 320
+      },
+      {
+        "id": "18-13",
+        "category": 18,
+        "prompt": "Назовите дорожный знак.",
+        "answer": "Автомагистраль",
+        "image": "assets/c18-13.webp",
+        "answerOnly": false,
+        "masks": [],
+        "width": 213,
+        "height": 320
+      },
+      {
+        "id": "18-14",
+        "category": 18,
+        "prompt": "Назовите дорожный знак.",
+        "answer": "Тоннель",
+        "image": "assets/c18-14.webp",
+        "answerOnly": false,
+        "masks": [],
+        "width": 320,
+        "height": 320
+      },
+      {
+        "id": "18-15",
+        "category": 18,
+        "prompt": "Назовите дорожный знак.",
+        "answer": "Скользкая дорога",
+        "image": "assets/c18-15.webp",
+        "answerOnly": false,
+        "masks": [],
+        "width": 363,
+        "height": 320
+      }
+    ],
+    [
+      {
+        "id": "19-0",
+        "category": 19,
+        "prompt": "Назовите марку автомобиля.",
+        "answer": "Honda",
+        "image": "assets/c19-00.webp",
+        "answerOnly": false,
+        "masks": [
+          [
+            0.1189,
+            0.56911,
+            0.07317,
+            0.10163
+          ],
+          [
+            0.05488,
+            0.69919,
+            0.17683,
+            0.11382
+          ]
+        ],
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "id": "19-1",
+        "category": 19,
+        "prompt": "Назовите марку автомобиля.",
+        "answer": "Kia",
+        "image": "assets/c19-01.webp",
+        "answerOnly": false,
+        "masks": [
+          [
+            0.82317,
+            0.45935,
+            0.07012,
+            0.06098
+          ],
+          [
+            0.73171,
+            0.5813,
+            0.21037,
+            0.11789
+          ]
+        ],
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "id": "19-2",
+        "category": 19,
+        "prompt": "Назовите марку автомобиля.",
+        "answer": "Mazda",
+        "image": "assets/c19-02.webp",
+        "answerOnly": false,
+        "masks": [
+          [
+            0.7622,
+            0.50407,
+            0.07622,
+            0.07724
+          ],
+          [
+            0.72866,
+            0.55285,
+            0.10061,
+            0.10163
+          ]
+        ],
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "id": "19-3",
+        "category": 19,
+        "prompt": "Назовите марку автомобиля.",
+        "answer": "Subaru",
+        "image": "assets/c19-03.webp",
+        "answerOnly": false,
+        "masks": [
+          [
+            0.10606,
+            0.53883,
+            0.06364,
+            0.12621
+          ],
+          [
+            0.07576,
+            0.63107,
+            0.13939,
+            0.09709
+          ]
+        ],
+        "width": 1024,
+        "height": 639
+      },
+      {
+        "id": "19-4",
+        "category": 19,
+        "prompt": "Назовите марку автомобиля.",
+        "answer": "Mitsubishi",
+        "image": "assets/c19-04.webp",
+        "answerOnly": false,
+        "masks": [
+          [
+            0.71341,
+            0.4187,
+            0.07317,
+            0.06911
+          ],
+          [
+            0.72256,
+            0.53252,
+            0.14634,
+            0.0935
+          ]
+        ],
+        "width": 720,
+        "height": 540
+      },
+      {
+        "id": "19-5",
+        "category": 19,
+        "prompt": "Назовите марку автомобиля.",
+        "answer": "Nissan",
+        "image": "assets/c19-05.webp",
+        "answerOnly": false,
+        "masks": [
+          [
+            0.7622,
+            0.53252,
+            0.07317,
+            0.08943
+          ],
+          [
+            0.71037,
+            0.67886,
+            0.16463,
+            0.0813
+          ]
+        ],
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "id": "19-6",
+        "category": 19,
+        "prompt": "Назовите марку автомобиля.",
+        "answer": "Suzuki",
+        "image": "assets/c19-06.webp",
+        "answerOnly": false,
+        "masks": [
+          [
+            0.25915,
+            0.47967,
+            0.07622,
+            0.0935
+          ],
+          [
+            0.17073,
+            0.65041,
+            0.18598,
+            0.10163
+          ],
+          [
+            0.40549,
+            0.14228,
+            0.12195,
+            0.06504
+          ]
+        ],
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "id": "19-7",
+        "category": 19,
+        "prompt": "Назовите марку автомобиля.",
+        "answer": "Volvo",
+        "image": "assets/c19-07.webp",
+        "answerOnly": false,
+        "masks": [
+          [
+            0.42121,
+            0.37097,
+            0.10909,
+            0.13441
+          ]
+        ],
+        "width": 3000,
+        "height": 1688
+      },
+      {
+        "id": "19-8",
+        "category": 19,
+        "prompt": "Назовите марку автомобиля.",
+        "answer": "Citroën",
+        "image": "assets/c19-08.webp",
+        "answerOnly": false,
+        "masks": [
+          [
+            0.21515,
+            0.53226,
+            0.08485,
+            0.11828
+          ],
+          [
+            0.18182,
+            0.62903,
+            0.14545,
+            0.10753
+          ]
+        ],
+        "width": 480,
+        "height": 270
+      },
+      {
+        "id": "19-9",
+        "category": 19,
+        "prompt": "Назовите марку автомобиля.",
+        "answer": "Fiat",
+        "image": "assets/c19-09.webp",
+        "answerOnly": false,
+        "masks": [
+          [
+            0.71951,
+            0.48374,
+            0.07012,
+            0.07724
+          ],
+          [
+            0.78049,
+            0.56098,
+            0.17683,
+            0.09756
+          ]
+        ],
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "id": "19-10",
+        "category": 19,
+        "prompt": "Назовите марку автомобиля.",
+        "answer": "Jeep",
+        "image": "assets/c19-10.webp",
+        "answerOnly": false,
+        "masks": [
+          [
+            0.15244,
+            0.4187,
+            0.21646,
+            0.11382
+          ],
+          [
+            0.36585,
+            0.54065,
+            0.06707,
+            0.0935
+          ]
+        ],
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "id": "19-11",
+        "category": 19,
+        "prompt": "Назовите марку автомобиля.",
+        "answer": "Mini",
+        "image": "assets/c19-11.webp",
+        "answerOnly": false,
+        "masks": [
+          [
+            0.53939,
+            0.55909,
+            0.1303,
+            0.15455
+          ],
+          [
+            0.48788,
+            0.46818,
+            0.13333,
+            0.09545
+          ]
+        ],
+        "width": 1200,
+        "height": 800
+      },
+      {
+        "id": "19-12",
+        "category": 19,
+        "prompt": "Назовите марку автомобиля.",
+        "answer": "Geely",
+        "image": "assets/c19-12.webp",
+        "answerOnly": false,
+        "masks": [
+          [
+            0.7622,
+            0.39431,
+            0.1189,
+            0.07724
+          ],
+          [
+            0.73171,
+            0.61789,
+            0.22256,
+            0.09756
+          ]
+        ],
+        "width": 1067,
+        "height": 800
+      },
+      {
+        "id": "19-13",
+        "category": 19,
+        "prompt": "Назовите марку автомобиля.",
+        "answer": "Chery",
+        "image": "assets/c19-13.png",
+        "answerOnly": false,
+        "masks": [
+          [
+            0.14242,
+            0.22772,
+            0.08485,
+            0.09406
+          ],
+          [
+            0.09091,
+            0.35149,
+            0.12121,
+            0.13366
+          ]
+        ],
+        "width": 1980,
+        "height": 1214
+      },
+      {
+        "id": "19-14",
+        "category": 19,
+        "prompt": "Назовите марку автомобиля.",
+        "answer": "Haval",
+        "image": "assets/c19-14.jpg",
+        "answerOnly": false,
+        "masks": [
+          [
+            0.09394,
+            0.33186,
+            0.14242,
+            0.09735
+          ],
+          [
+            0.10909,
+            0.45133,
+            0.14242,
+            0.10619
+          ]
+        ],
+        "width": 876,
+        "height": 600
+      },
+      {
+        "id": "19-15",
+        "category": 19,
+        "prompt": "Назовите марку автомобиля.",
+        "answer": "УАЗ",
+        "image": "assets/c19-15.webp",
+        "answerOnly": false,
+        "masks": [
+          [
+            0.19091,
+            0.40828,
+            0.14848,
+            0.11243
+          ],
+          [
+            0.16364,
+            0.57396,
+            0.12727,
+            0.12426
+          ]
+        ],
+        "width": 1170,
+        "height": 600
+      }
+    ]
+  ]
+}
